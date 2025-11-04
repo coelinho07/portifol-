@@ -1,0 +1,44 @@
+body {
+    padding: 10px;
+    margin: 5pc 20pc 5pc 20pc;
+    border: 1px solid antiquewhite;
+    border-radius: 30px;
+    background-color: rgb(114, 7, 7);
+    color: rgb(231, 142, 26);
+}
+
+.topo {
+    margin: 10px 10pc 10px 15pc;
+    display: flex;
+    gap: 20px;
+    text-align: center;
+}
+
+.topo img {
+    max-width: 1000px;
+    height: auto;
+    border-radius: 20%;
+}
+
+.topo h1 {
+    align-self: center;
+}
+
+table {
+    text-align: center;
+    align-self: center;
+    width: 80%;
+    border-collapse: collapse;
+}
+
+
+th, td {
+    padding: 8px;
+    border: 1px solid antiquewhite;
+    border-radius: 20%;
+}
+
+.skills, .mim {
+    padding-left: 20px;
+    font-size: 18px;
+}
